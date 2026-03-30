@@ -1,0 +1,148 @@
+.chat-page {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.chat-card {
+  width: min(900px, 100%);
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.chat-card header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.chat-card header p {
+  margin: 0.4rem 0 0;
+  color: #4b5563;
+}
+
+.chat-box {
+  min-height: 360px;
+  max-height: 55vh;
+  overflow-y: auto;
+  background: #f8fafc;
+  border-radius: 0.75rem;
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.message-row {
+  display: flex;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-row.assistant {
+  justify-content: flex-start;
+}
+
+.message-bubble {
+  max-width: 75%;
+  border-radius: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  line-height: 1.45;
+}
+
+.message-row.user .message-bubble {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.message-row.assistant .message-bubble {
+  background: #e2e8f0;
+  color: #111827;
+}
+
+.jp-line {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.romaji-line,
+.explanation-line {
+  margin: 0.35rem 0 0;
+  color: #1f2937;
+}
+
+.loading {
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.input-bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.65rem;
+}
+
+.composer {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.input-bar select {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.6rem;
+  padding: 0.7rem 0.75rem;
+  background: #ffffff;
+}
+
+.input-bar input {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.6rem;
+  padding: 0.7rem 0.8rem;
+  font-size: 1rem;
+}
+
+.input-bar button {
+  border: none;
+  border-radius: 0.6rem;
+  background: #0f766e;
+  color: #ffffff;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-bar button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.regenerate-button {
+  width: fit-content;
+  border: 1px solid #0f766e;
+  border-radius: 0.6rem;
+  background: #ffffff;
+  color: #0f766e;
+  padding: 0.55rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.regenerate-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .chat-page {
+    padding: 1rem 0.6rem;
+  }
+
+  .message-bubble {
+    max-width: 88%;
+  }
+}
